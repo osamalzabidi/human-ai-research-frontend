@@ -1,1 +1,1 @@
-# human-ai-research-desktop
+# human-ai-research-frontend
